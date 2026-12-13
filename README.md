@@ -1,36 +1,23 @@
-# Nesne Tabanlı Programlama I
+# Nesne Tabanlı Programlama I · Etkileşimli Ders Alanı
 
-> C# ile programlama temellerinden nesne yönelimli tasarıma uzanan 14 haftalık ders planı.
+Bu GitHub Pages sitesi, 515012164 kodlu Nesne Tabanlı Programlama I dersini C# ile, Bologna haftalık akışına göre çalışmak için hazırlandı.
 
-Bu depo, ders boyunca ele alınan konuları haftalık bir yol haritası halinde sunar. Örnekler ve materyaller ilgili hafta başlıkları altında paylaşılır.
+## Öğrenci alanı
 
-## Ders planı
+[14 haftalık ders planını ve çalışma alanını aç](https://serkan-akan.github.io/NesneTabanliProgramlama1/)
 
-| Hafta | Konu başlıkları |
-|---:|---|
-| 1 | C# ve .NET’e giriş, geliştirme ortamının kurulumu |
-| 2 | Değişkenler, veri tipleri, operatörler, girdi ve çıktı |
-| 3 | Koşul yapıları ve döngüler |
-| 4 | Diziler ve koleksiyonlar |
-| 5 | Metotlar, parametreler ve dönüş değerleri |
-| 6 | Sınıflar, nesneler ve yapıcı metotlar |
-| 7 | Sınıf üyeleri, özellikler ve metotlar |
-| 8 | Erişim belirleyiciler ve kapsülleme |
-| 9 | Kalıtım ve çok biçimlilik |
-| 10 | Soyut sınıflar ve arayüzler |
-| 11 | İstisna yönetimi |
-| 12 | Dosya işlemleri ve hata yönetimi |
-| 13 | Koleksiyonlar ve jenerik tipler |
-| 14 | Öğrenci projeleri ve değerlendirme |
+## Ders bilgisi
 
-## Öğrenme akışı
+- Program: Bilgisayar Programcılığı
+- Yarıyıl: 2
+- Haftalık ders: 3+0
+- AKTS: 5
 
-**Temeller → Kontrol yapıları → Nesne yönelimli tasarım → Uygulama projesi**
+Haftalarda öğrenme kazanımları, C# anlatımı, kod örneği, beklenen sonuç, adım adım çözüm, yaygın hata, uygulama ve öz değerlendirme sorusu bulunur. Kişisel not ve ilerleme yerel tarayıcıda tutulur.
 
-Konu sıralaması, programlama temellerinden başlayarak sınıf tasarımı ve proje geliştirmeye ilerler. Haftalık içerikler ders sürecinde güncellenir.
+Konu sırası Bologna Bilgi Paketiyle eşleştirilmiş; anlatım ve kod örnekleri bu ders için özgün oluşturulmuştur.
 
----
+- [Bologna Bilgi Paketi](https://obs.dpu.edu.tr/oibs/bologna/progAbout.aspx?lang=tr&curSunit=51501)
+- [Microsoft Learn · C#](https://learn.microsoft.com/en-us/dotnet/csharp/)
 
-**Öğretim elemanı:** Öğr. Gör. Serkan Akan  
-**Programlama dili:** C#  
-**Dil:** Türkçe
+Statik HTML, CSS ve JavaScript kullanır; ek paket gerektirmez.
