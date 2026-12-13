@@ -1,0 +1,50 @@
+Hafta 1: C#'a Giriş
+C# ve .NET Framework
+C# Dili:
+
+Tanıtım: C# (C Sharp), Microsoft tarafından geliştirilen, modern, nesne tabanlı ve tip güvenli bir programlama dilidir. C# dilinin amacı, hem basit hem de güçlü bir dil sunarak yazılım geliştirme sürecini kolaylaştırmaktır.
+Tarihçe: C# dili, ilk olarak 2000 yılında Microsoft tarafından tanıtılmıştır. Anders Hejlsberg liderliğindeki bir ekip tarafından geliştirilmiştir. İlk sürümü 2002 yılında .NET Framework ile birlikte piyasaya sürülmüştür.
+Özellikler:
+Nesne Tabanlı Programlama (OOP): C# dili, nesne tabanlı programlama prensiplerini destekler.
+Tip Güvenliği: C# dili, tip güvenliğini sağlar ve bu sayede hataların erken tespit edilmesine yardımcı olur.
+Çoklu Platform Desteği: C# dili, .NET Core ve .NET 5/6 ile birlikte Windows, macOS ve Linux gibi farklı platformlarda çalışabilir.
+Zengin Kütüphane Desteği: C# dili, geniş bir standart kütüphane seti sunar.
+.NET Framework:
+
+Tanıtım: .NET Framework, Microsoft tarafından geliştirilen ve C# gibi dillerin çalıştırılmasını sağlayan bir yazılım geliştirme platformudur. .NET Framework, uygulamaların geliştirilmesi, dağıtılması ve çalıştırılması için gerekli olan araçları ve kütüphaneleri içerir.
+Bileşenler:
+CLR (Common Language Runtime): .NET uygulamalarının çalıştırıldığı ortamdır. Bellek yönetimi, hata ayıklama ve güvenlik gibi hizmetler sunar.
+FCL (Framework Class Library): .NET uygulamalarının geliştirilmesi için gerekli olan sınıfları ve metodları içeren kütüphanelerdir.
+Kullanım Alanları: .NET Framework, masaüstü uygulamaları, web uygulamaları, mobil uygulamalar ve oyun geliştirme gibi çeşitli alanlarda kullanılır.
+Visual Studio Kurulumu
+Visual Studio:
+
+Tanıtım: Visual Studio, Microsoft tarafından geliştirilen ve C# gibi dillerde yazılım geliştirmek için kullanılan bir entegre geliştirme ortamıdır (IDE). Visual Studio, kod yazma, hata ayıklama, test etme ve dağıtma gibi işlemleri kolaylaştırır.
+Kurulum: Visual Studio'nun kurulumu için aşağıdaki adımlar izlenir:
+Visual Studio İndirme Sayfası üzerinden Visual Studio indirilir.
+İndirilen kurulum dosyası çalıştırılır ve kurulum sihirbazı takip edilerek Visual Studio kurulumu tamamlanır.
+Kurulum sırasında, C# ve .NET geliştirme araçlarının seçildiğinden emin olunur.
+Proje Oluşturma ve İlk Programın Yazılması
+Proje Oluşturma:
+
+Visual Studio açılır.
+"Create a new project" seçeneği tıklanır.
+"Console App (.NET Core)" veya "Console App (.NET Framework)" şablonu seçilir.
+Proje adı ve konumu belirlenir ve "Create" butonuna tıklanır.
+İlk Program:
+
+Hello, World! Programı: Aşağıdaki kod, C# dilinde yazılmış basit bir "Hello, World!" programıdır.
+using System;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Hello, World!");
+    }
+}
+Açıklama:
+using System;: System kütüphanesini kullanarak konsol işlemlerini gerçekleştirmemizi sağlar.
+class Program: Program sınıfını tanımlar.
+static void Main(string[] args): Programın giriş noktası olan Main metodunu tanımlar.
+Console.WriteLine("Hello, World!");: Konsol ekranına "Hello, World!" yazdırır.

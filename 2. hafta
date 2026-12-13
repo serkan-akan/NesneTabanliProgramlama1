@@ -1,0 +1,27 @@
+# :star: Hafta 2: Temel C# Sözdizimi :star:
+
+## :book: Değişkenler ve Veri Tipleri
+
+### **Değişkenler:**
+Değişkenler, programda veri saklamak için kullanılan isimlendirilmiş alanlardır. Değişkenler, belirli bir veri tipine sahip olabilir ve bu veri tipine uygun değerler saklayabilir.
+
+---
+
+### **Veri Tipleri:**
+- **`int`**: Tam sayılar için kullanılır.
+- **`double`**: Ondalıklı sayılar için kullanılır.
+- **`char`**: Tek bir karakter için kullanılır.
+- **`string`**: Karakter dizileri için kullanılır.
+- **`bool`**: Doğru veya yanlış (true/false) değerleri için kullanılır.
+
+---
+
+### **Değişken Tanımlama:**
+Değişkenler, veri tipi belirtilerek ve bir isim verilerek tanımlanır.
+
+```csharp
+int yas = 25;
+double maas = 3500.75;
+char cinsiyet = 'E';
+string ad = "Ali";
+bool evliMi = false;
